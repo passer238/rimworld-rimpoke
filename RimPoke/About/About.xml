@@ -14,8 +14,8 @@ English localization is included. Set RimWorld's language to English to play wit
 
 v7.1.0 Full Eight-State Animation Atlases, Shiny Variants, and Style Unification
 - Replaced and expanded 174 species, form, and gender animation sets (63 base species, 105 forms, and 6 gender variants) across both main and extended eight-state atlases, bringing main and extended atlases to full symmetry (2,794 main + 2,794 extended = 5,588 total).
-- Unified combat sprite art to the PMD B1 pixel-art baseline (binary alpha, up to 67 colors, shared per-action scale and ground anchor) with body-size dual resolution split (5,416 at 512×1024 and 172 at 1024×2048).
-- Generated official-palette shiny animation atlases (including Legends: Z-A Mega forms, Commander Dondozo forms, and gender variants) and rebuilt 1,392 matching four-direction static sprites from the base atlases.
+- Unified all 5,587 combat animation atlases (preserving the Abomasnow golden reference) to the PMD B1 pixel-art baseline using a single shared scale across every main and extended atlas pair (binary alpha, up to 67 colors, shared ground anchor), eliminating abrupt size jumps when turning, switching actions, or transitioning between static and animated frames, with body-size dual resolution split (5,416 at 512×1024 and 172 at 1024×2048).
+- Generated official-palette shiny animation atlases (including Legends: Z-A Mega forms, Commander Dondozo forms, and gender variants), aligned Miraidon's Drive Mode with the updated Miraidon artwork and smoothed Miraidon/Koraidon ride-to-battle scale transitions (1.04× ↔ 1.08×), and synchronized 1,760 matching four-direction static sprites from the base atlases.
 - Updated the built-in offline Wiki and full encyclopedia to display both normal and shiny extended animation atlases.
 
 v7.0.0 Ecology and the National Pokédex
@@ -68,8 +68,8 @@ https://github.com/passer238/rimworld-rimpoke/issues
 
 v7.1.0 八态动画图集全量对齐、画风统一与官方闪光补齐
 - 重绘并补齐 174 组宝可梦、特殊形态与性别变体（63 个基础种、105 个特殊形态、6 个性别变体）的普通与闪光八态动作图集，共更新/新增 696 张图集；补齐全部缺失的普通与闪光扩展图集，主四态与扩展八态图集实现 2,794 / 2,794 完全对称，全库动作图集增至 5,588 张。
-- 全库战斗向动作图集与四向静态图按 PMD B1 像素画风统一规范化（固定 4×8 格、二值透明 0/255、单动作共享缩放与地面锚点、调色板收敛至 67 色以内），并按游戏实际渲染体型分流 512×1024 与 1024×2048 双规格（高清 1024×2048 图集增至 172 张）。
-- 按官方闪光配色补齐对应 174 组普通与扩展闪光图集（含《宝可梦传说 Z-A》新增 Mega 形态、吃吼霸指令形态、超极巨形态与性别变体），并从基础图集同步重截 1,392 张普/闪四向静态图，使待机静态与动态动作朝向完全一致。
+- 全库战斗向动作图集与四向静态图按 PMD B1 像素画风统一规范化（固定 4×8 格、二值透明 0/255、整套主/扩图集全局统一缩放比例与地面锚点、调色板收敛至 67 色以内），彻底修复转身、待机、攻击及静态/动态切换时的大小突变问题，并按游戏实际渲染体型分流 512×1024 与 1024×2048 双规格（高清 1024×2048 图集增至 172 张）。
+- 按官方闪光配色补齐对应 174 组普通与扩展闪光图集（含《宝可梦传说 Z-A》新增 Mega 形态、吃吼霸指令形态、超极巨形态与性别变体），统一密勒顿行驶形态画风并平滑密勒顿／故勒顿骑乘与战斗形态渲染倍率（1.04× ↔ 1.08×），同时从基础图集同步重截对齐 1,760 张普/闪四向静态图。
 - 同步更新图集加载器校验、离线 Wiki 图集与形态预览视图及全量百科。
 
 v7.0.0 生态调查与全图鉴获取

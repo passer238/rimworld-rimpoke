@@ -219,13 +219,13 @@ namespace RimPoke
 
             // 故勒顿 / 密勒顿（骑乘形态 ↔ 完整战斗形态）
             Add("koraidon_ride", "故勒顿·疾驰形态", "格斗", "龙", 0.92f, 0.92f, 1.02f, "绯红脉动",
-                "", "", "", 1.02f, new Color(1.00f, 0.78f, 0.66f), true);
+                "", "", "", 1.04f, new Color(1.00f, 0.78f, 0.66f), true);
             Add("koraidon_battle", "故勒顿·完全形态", "格斗", "龙", 1.36f, 1.08f, 1.18f, "绯红脉动",
-                "", "", "", 1.16f, new Color(1.00f, 0.62f, 0.46f), true);
+                "", "", "", 1.08f, new Color(1.00f, 0.62f, 0.46f), true);
             Add("miraidon_ride", "密勒顿·行驶形态", "电", "龙", 0.92f, 0.92f, 1.02f, "强子引擎",
-                "", "", "", 1.02f, new Color(0.76f, 0.78f, 1.00f), true);
+                "", "", "", 1.04f, new Color(0.76f, 0.78f, 1.00f), true);
             Add("miraidon_battle", "密勒顿·完整形态", "电", "龙", 1.08f, 1.38f, 1.16f, "强子引擎",
-                "", "", "", 1.16f, new Color(0.66f, 0.72f, 1.00f), true);
+                "", "", "", 1.08f, new Color(0.66f, 0.72f, 1.00f), true);
 
             // 阿尔宙斯 18 属性石板 & 银伴战兽 18 属性记忆
             for (int i = 0; i < AllEighteenTypes.Length; i++)
