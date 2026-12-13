@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PKC_DoBillsCampWorkshop.label>craft at camp workshop</PKC_DoBillsCampWorkshop.label>
+  <PKC_DoBillsCampWorkshop.verb>craft at</PKC_DoBillsCampWorkshop.verb>
+  <PKC_DoBillsCampWorkshop.gerund>crafting at</PKC_DoBillsCampWorkshop.gerund>
+
+  <PKC_DoBillsHerbalistBench.label>compound remedies at herbalist bench</PKC_DoBillsHerbalistBench.label>
+  <PKC_DoBillsHerbalistBench.verb>compound at</PKC_DoBillsHerbalistBench.verb>
+  <PKC_DoBillsHerbalistBench.gerund>compounding at</PKC_DoBillsHerbalistBench.gerund>
+
+  <PKC_DoBillsPoweredSawmill.label>process materials at powered sawmill</PKC_DoBillsPoweredSawmill.label>
+  <PKC_DoBillsPoweredSawmill.verb>work at</PKC_DoBillsPoweredSawmill.verb>
+  <PKC_DoBillsPoweredSawmill.gerund>working at</PKC_DoBillsPoweredSawmill.gerund>
+
+  <PKC_DoBillsAppraisalStand.label>appraise treasures at appraisal bench</PKC_DoBillsAppraisalStand.label>
+  <PKC_DoBillsAppraisalStand.verb>appraise at</PKC_DoBillsAppraisalStand.verb>
+  <PKC_DoBillsAppraisalStand.gerund>appraising at</PKC_DoBillsAppraisalStand.gerund>
+
+  <PKC_DoBillsCampHearth.label>cook meals at camp heating stove</PKC_DoBillsCampHearth.label>
+  <PKC_DoBillsCampHearth.verb>cook at</PKC_DoBillsCampHearth.verb>
+  <PKC_DoBillsCampHearth.gerund>cooking at</PKC_DoBillsCampHearth.gerund>
+
+  <PKC_DoBillsBerryPress.label>press berries at berry juicer</PKC_DoBillsBerryPress.label>
+  <PKC_DoBillsBerryPress.verb>press berries at</PKC_DoBillsBerryPress.verb>
+  <PKC_DoBillsBerryPress.gerund>pressing berries at</PKC_DoBillsBerryPress.gerund>
+
+  <PKC_DoBillsDryingRack.label>dry berries at drying rack</PKC_DoBillsDryingRack.label>
+  <PKC_DoBillsDryingRack.verb>dry berries at</PKC_DoBillsDryingRack.verb>
+  <PKC_DoBillsDryingRack.gerund>drying berries at</PKC_DoBillsDryingRack.gerund>
+</LanguageData>

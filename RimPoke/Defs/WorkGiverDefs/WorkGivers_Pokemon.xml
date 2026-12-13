@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ==================== 手工类营地工作台 ==================== -->
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsCampWorkshop</defName>
+    <label>在营地工坊制作</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>99</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_PokeWorkbench</li>
+      <li>PKC_BallAssemblyBench</li>
+    </fixedBillGiverDefs>
+    <verb>制作于</verb>
+    <gerund>制作于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsHerbalistBench</defName>
+    <label>在草药调剂台调配</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>96</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_HerbalistBench</li>
+    </fixedBillGiverDefs>
+    <verb>调配于</verb>
+    <gerund>调配于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsPoweredSawmill</defName>
+    <label>在机动锯木台加工</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>92</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_PoweredSawmill</li>
+    </fixedBillGiverDefs>
+    <verb>加工于</verb>
+    <gerund>加工于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsAppraisalStand</defName>
+    <label>在珍宝鉴定台鉴定</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>85</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_AppraisalStand</li>
+    </fixedBillGiverDefs>
+    <verb>鉴定于</verb>
+    <gerund>鉴定于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <!-- ==================== 烹饪类营地工作台 ==================== -->
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsCampHearth</defName>
+    <label>在营地暖炉灶台烹饪</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Cooking</workType>
+    <priorityInType>100</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_CampHearth</li>
+    </fixedBillGiverDefs>
+    <verb>烹饪于</verb>
+    <gerund>烹饪于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsBerryPress</defName>
+    <label>在树果榨汁机榨汁</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Cooking</workType>
+    <priorityInType>85</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_BerryPress</li>
+    </fixedBillGiverDefs>
+    <verb>榨汁于</verb>
+    <gerund>榨汁于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>PKC_DoBillsDryingRack</defName>
+    <label>在晒果架晾晒</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Cooking</workType>
+    <priorityInType>80</priorityInType>
+    <fixedBillGiverDefs>
+      <li>PKC_DryingRack</li>
+    </fixedBillGiverDefs>
+    <verb>晾晒于</verb>
+    <gerund>晾晒于</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+</Defs>
