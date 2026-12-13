@@ -3,7 +3,7 @@
   <name>RimPoke 边缘宝可梦</name>
   <author>xyz</author>
   <packageId>rimpoke.rimworld</packageId>
-  <modVersion>7.1.0</modVersion>
+  <modVersion>7.1.1</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -11,6 +11,9 @@
   <description>RimPoke — Pokémon Colony for RimWorld 1.6 / 1.7
 A full National Pokédex colony mod: 1,025 species, 248 forms, 849 moves, 314 abilities, 129 League stages, camp jobs, crafting, exploration, and an in-game wiki.
 English localization is included. Set RimWorld's language to English to play with English names, descriptions, and UI.
+
+v7.1.1 Workbench Bill WorkGiver Fix
+- Added WorkGiver_DoBill definitions and fixedBillGiverDefs for all 8 camp worktables (Camp Workshop, Poké Ball Assembly Bench, Herbalist Bench, Powered Sawmill, Treasure Appraisal Bench under Crafting; Camp Heating Stove, Berry Juicer, Drying Rack under Cooking), fixing colonists being unable to automatically take or prioritize crafting/cooking bills on RimWorld 1.6 and 1.7.
 
 v7.1.0 Full Eight-State Animation Atlases, Shiny Variants, and Style Unification
 - Replaced and expanded 174 species, form, and gender animation sets (63 base species, 105 forms, and 6 gender variants) across both main and extended eight-state atlases, bringing main and extended atlases to full symmetry (2,794 main + 2,794 extended = 5,588 total).
@@ -65,6 +68,9 @@ https://github.com/passer238/rimworld-rimpoke/issues
 本模组为免费、非商业同人作品。宝可梦角色名称、形象及相关设定版权归 Nintendo / Creatures / GAME FREAK / The Pokémon Company 所有。宝可梦像素与动作素材取自 PMDCollab / SpriteCollab（CC BY-NC 4.0）/ Pokemon World，道具图标与基础数据参考 PokéAPI。完整署名见模组 CREDITS.md 与 Wiki。
 
 更新日志
+
+v7.1.1 营地工作台清单工作分配修复
+- 补齐营地工坊（PKC_PokeWorkbench）、精灵球流水线台、草药调剂台、机动锯木台、珍宝鉴定台（手工）以及营地暖炉灶台、树果榨汁机、晒果架（烹饪）共 8 座工作台的 WorkGiver_DoBill 与 fixedBillGiverDefs 定义，修复殖民者在 RimWorld 1.6 / 1.7 中无法自动接单或右键优先制作清单的问题。
 
 v7.1.0 八态动画图集全量对齐、画风统一与官方闪光补齐
 - 重绘并补齐 174 组宝可梦、特殊形态与性别变体（63 个基础种、105 个特殊形态、6 个性别变体）的普通与闪光八态动作图集，共更新/新增 696 张图集；补齐全部缺失的普通与闪光扩展图集，主四态与扩展八态图集实现 2,794 / 2,794 完全对称，全库动作图集增至 5,588 张。

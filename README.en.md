@@ -2,7 +2,7 @@
 
 A full National Pokédex colony mod for **RimWorld 1.6 / 1.7**: **1,025** species, **248** alternate forms, **849** moves, **314** abilities, and a complete in-game wiki.
 
-Current version **v7.1.0**
+Current version **v7.1.1**
 
 ## Contents
 
