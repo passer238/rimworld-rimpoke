@@ -3,7 +3,7 @@
   <name>RimPoke 边缘宝可梦</name>
   <author>xyz</author>
   <packageId>rimpoke.rimworld</packageId>
-  <modVersion>7.0.0</modVersion>
+  <modVersion>7.1.0</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -11,6 +11,12 @@
   <description>RimPoke — Pokémon Colony for RimWorld 1.6 / 1.7
 A full National Pokédex colony mod: 1,025 species, 248 forms, 849 moves, 314 abilities, 129 League stages, camp jobs, crafting, exploration, and an in-game wiki.
 English localization is included. Set RimWorld's language to English to play with English names, descriptions, and UI.
+
+v7.1.0 Full Eight-State Animation Atlases, Shiny Variants, and Style Unification
+- Replaced and expanded 174 species, form, and gender animation sets (63 base species, 105 forms, and 6 gender variants) across both main and extended eight-state atlases, bringing main and extended atlases to full symmetry (2,794 main + 2,794 extended = 5,588 total).
+- Unified combat sprite art to the PMD B1 pixel-art baseline (binary alpha, up to 67 colors, shared per-action scale and ground anchor) with body-size dual resolution split (5,416 at 512×1024 and 172 at 1024×2048).
+- Generated official-palette shiny animation atlases (including Legends: Z-A Mega forms, Commander Dondozo forms, and gender variants) and rebuilt 1,392 matching four-direction static sprites from the base atlases.
+- Updated the built-in offline Wiki and full encyclopedia to display both normal and shiny extended animation atlases.
 
 v7.0.0 Ecology and the National Pokédex
 - Survey regions and track species. Use targeted lures, seven kinds of temporary caravan sites, capture expeditions, and artificial habitats to find ordinary species.
@@ -27,7 +33,7 @@ RimWorld 1.6 / 1.7 · 全世代宝可梦全图鉴模组
 - 1,025 种宝可梦，覆盖全九世代；248 个特殊形态（Mega / 超极巨 / 地区形态 / 传说合体 / 太晶等）
 - 849 个原生招式，接入 RimWorld 原生 AbilityDef：射程环、AOE 预览、冷却与施法读条
 - 314 项特性实时运行时结算；25 种性格、IV/EV 培养、携带道具、薄荷 / 王冠 / 特性胶囊
-- 2,618 张 512×1024 四态动画图集：Walk / Idle / Sleep / Attack，四方向逐帧
+- 5,588 张动作图集：2,794 张主四态 + 2,794 张扩展八态（全对称）；其中 5,416 张为 512×1024、172 张为 1024×2048，按 Walk / Idle / Sleep / Attack / Shoot / Charge / Hurt / Hop 四方向逐帧
 - 13 项营地自动工作、18 属性生存生态、8 大双人共鸣、天气与元素连携
 - 129 关道馆联盟、无限对战塔、8 条传说远征、4 套开局剧本、5 大势力、11 项事件
 - 全图鉴 Wiki：物种、招式、特性、物品、建筑、配方、图库与配置说明
@@ -59,6 +65,12 @@ https://github.com/passer238/rimworld-rimpoke/issues
 本模组为免费、非商业同人作品。宝可梦角色名称、形象及相关设定版权归 Nintendo / Creatures / GAME FREAK / The Pokémon Company 所有。宝可梦像素与动作素材取自 PMDCollab / SpriteCollab（CC BY-NC 4.0）/ Pokemon World，道具图标与基础数据参考 PokéAPI。完整署名见模组 CREDITS.md 与 Wiki。
 
 更新日志
+
+v7.1.0 八态动画图集全量对齐、画风统一与官方闪光补齐
+- 重绘并补齐 174 组宝可梦、特殊形态与性别变体（63 个基础种、105 个特殊形态、6 个性别变体）的普通与闪光八态动作图集，共更新/新增 696 张图集；补齐全部缺失的普通与闪光扩展图集，主四态与扩展八态图集实现 2,794 / 2,794 完全对称，全库动作图集增至 5,588 张。
+- 全库战斗向动作图集与四向静态图按 PMD B1 像素画风统一规范化（固定 4×8 格、二值透明 0/255、单动作共享缩放与地面锚点、调色板收敛至 67 色以内），并按游戏实际渲染体型分流 512×1024 与 1024×2048 双规格（高清 1024×2048 图集增至 172 张）。
+- 按官方闪光配色补齐对应 174 组普通与扩展闪光图集（含《宝可梦传说 Z-A》新增 Mega 形态、吃吼霸指令形态、超极巨形态与性别变体），并从基础图集同步重截 1,392 张普/闪四向静态图，使待机静态与动态动作朝向完全一致。
+- 同步更新图集加载器校验、离线 Wiki 图集与形态预览视图及全量百科。
 
 v7.0.0 生态调查与全图鉴获取
 - 为 1,025 种宝可梦加入图鉴生态资料，涵盖 875 种普通种、125 种特殊种和 25 种化石种。普通迁徙按群系、天气、季节和图鉴进度选择目标。

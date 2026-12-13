@@ -2,7 +2,7 @@
 
 A full National Pokédex colony mod for **RimWorld 1.6 / 1.7**: **1,025** species, **248** alternate forms, **849** moves, **314** abilities, and a complete in-game wiki.
 
-Current version **v7.0.0**
+Current version **v7.1.0**
 
 ## Contents
 
@@ -10,7 +10,7 @@ Current version **v7.0.0**
 - **248** alternate forms (Mega Evolution, regional forms, Gigantamax, legendaries, and more)
 - **849** moves implemented as native RimWorld `AbilityDef`s
 - **314** abilities with real-time combat effects
-- **2,618** animated sprites (Walk / Idle / Sleep / Attack) at 512×1024 and 1024×2048
+- **5,588** eight-state animated sprite atlases (2,794 main + 2,794 extended; 5,416 at 512×1024 and 172 at 1024×2048; Walk / Idle / Sleep / Attack / Shoot / Charge / Hurt / Hop)
 - **129** League stages, endless battle tower, 8 legendary expeditions
 - **25** natures, **19** trainer outfits, **11** camps, **9** boss dens
 
@@ -48,8 +48,8 @@ Artificial habitats require suitable terrain, power and feed. Special species ha
 ```text
 RimPoke/
   About/          Mod metadata and preview images
-  AnimSheets/     512×1024 animated sprite atlases
-  AnimSheetsExt/  Extended animation atlases
+  AnimSheets/     Main 4-state animation atlases (512×1024 / 1024×2048)
+  AnimSheetsExt/  Extended animation atlases (512×1024 / 1024×2048)
   Defs/           RimWorld XML defs
   Languages/      Localization (ChineseSimplified / English)
   Patches/        XML patches

@@ -371,8 +371,8 @@ const SECTION_LINKS = {
     const extCount = sheets.filter((x) => !!x.extSrc).length;
     const initStage = getAnimStageProps("walk", "south");
     const panelTitle = hasAnyExt
-      ? `🎞️ 512×1024 八态动作图集与实时序列帧预览（${sheets.length} 主 + ${extCount} 扩展）`
-      : `🎞️ 512×1024 四态动作图集与实时序列帧预览（${sheets.length} 套）`;
+      ? `🎞️ 八态动作图集与实时序列帧预览（${sheets.length} 主 + ${extCount} 扩展）`
+      : `🎞️ 四态动作图集与实时序列帧预览（${sheets.length} 套）`;
     const panelSub = hasAnyExt
       ? "4列×8行 @ 128×128 (Walk/Attack/Idle/Sleep + Shoot/Charge/Hurt/Hop)"
       : "4列×8行 @ 128×128 (Walk / Attack / Idle / Sleep)";
@@ -419,7 +419,7 @@ const SECTION_LINKS = {
           <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;">
             ${thumbList.map((th) => `
               <div style="text-align:center;">
-                <div class="anim-sheet-thumb-box checker-bg" title="点击放大查看 512×1024 原始图集：${esc(th.label)}">
+                <div class="anim-sheet-thumb-box checker-bg" title="点击放大查看原始动作图集（规格按文件实际尺寸）：${esc(th.label)}">
                   <img class="pixel-img" data-allow-zoom="1" src="${esc(th.src)}" alt="${esc(s.label)} ${esc(th.label)} 图集" loading="lazy" />
                 </div>
                 <div class="muted" style="font-size:11px;margin-top:3px;">${esc(th.label)}</div>
@@ -1264,6 +1264,8 @@ const SECTION_LINKS = {
       portrait: m.portrait || "",
       animSheet: m.animSheet || "",
       animSheetShiny: m.animSheetShiny || "",
+      animExtSheet: m.animExtSheet || "",
+      animExtSheetShiny: m.animExtSheetShiny || "",
       ability: m.ability,
       phyMult: m.atkMult,
       spAMult: m.spAMult,
@@ -2317,7 +2319,7 @@ const SECTION_LINKS = {
     east: "东 / 右侧 (_east)",
     north: "北 / 背面 (_north)",
     west: "西 / 左侧 (_west)",
-    sheet: "512×1024 四态动作图集",
+    sheet: "动作图集（按文件实际规格）",
     portrait: "256×256 图鉴头像",
     pack: "负重驮包 (PokemonPack)",
     dessicated: "枯骨形态 (Dessicated)",
@@ -2422,7 +2424,7 @@ const SECTION_LINKS = {
           <span class="pill pill-green">共 ${G.total.toLocaleString()} 张 .png · 零遗漏展示</span>
         </div>
         <p style="margin-top:0;color:var(--ink-secondary);font-size:13px;">
-          自动扫描模组根目录下的 <strong>${dirs.filter((x) => x.count > 0).length}</strong> 个贴图子目录（含标清/HD/闪光/性别/特殊形态/512×1024 四态动作图集/驮包/枯骨/VfxFrames 特效帧/建筑四向/服饰穿戴/树果幼苗/UI/封面）。点击任意缩略图均可高清放大并拖拽缩放。
+          自动扫描模组根目录下的 <strong>${dirs.filter((x) => x.count > 0).length}</strong> 个贴图子目录（含标清/HD/闪光/性别/特殊形态/动作图集（按文件实际规格）/驮包/枯骨/VfxFrames 特效帧/建筑四向/服饰穿戴/树果幼苗/UI/封面）。点击任意缩略图均可高清放大并拖拽缩放。
         </p>
         <div class="gallery-cat-pills">${catPillsHtml}</div>
         <div class="gallery-toolbar">
@@ -2590,6 +2592,8 @@ const SECTION_LINKS = {
       portrait: gmaxForm.portrait || "",
       animSheet: gmaxForm.animSheet || "",
       animSheetShiny: gmaxForm.animSheetShiny || "",
+      animExtSheet: gmaxForm.animExtSheet || "",
+      animExtSheetShiny: gmaxForm.animExtSheetShiny || "",
       ability: "沿用原特性",
       phyMult: 1,
       spAMult: 1,
@@ -2632,7 +2636,7 @@ const SECTION_LINKS = {
         const sfImgId = (sf.portrait && sfBaseTex) ? `sfDirSprite_${sfIdx}` : "";
         const sfShinyImgId = sfShinyTex ? `sfDirShiny_${sfIdx}` : "";
         const sfAnimThumb = (sSheet, lbl) => sSheet
-          ? `<span class="form-thumb checker-bg" title="点击放大查看 512×1024 四态动作图集：${esc(lbl)}"><img class="pixel-img" data-allow-zoom="1" src="${esc(sSheet)}" alt="${esc(sf.label)} ${esc(lbl)}" loading="lazy" /><span class="form-system-icon">🎞</span></span>`
+          ? `<span class="form-thumb checker-bg" title="点击放大查看动作图集（规格按文件实际尺寸）：${esc(lbl)}"><img class="pixel-img" data-allow-zoom="1" src="${esc(sSheet)}" alt="${esc(sf.label)} ${esc(lbl)}" loading="lazy" /><span class="form-system-icon">🎞</span></span>`
           : "";
         const sfLiveAnim = sf.animSheet
           ? `<span class="form-thumb checker-bg" title="${esc(sf.label)} 实时行走/悬浮循环预览"><span class="anim-stage anim-4f" style="width:48px;height:48px;background-image:url('${esc(sf.animSheet)}');--anim-row-y:0%;"></span></span>`
@@ -2661,6 +2665,8 @@ const SECTION_LINKS = {
                 ${sfLiveAnim}
                 ${sfAnimThumb(sf.animSheet, "普色四态图集")}
                 ${sfAnimThumb(sf.animSheetShiny, "闪光四态图集")}
+                ${sfAnimThumb(sf.animExtSheet, "普色扩展动作图集")}
+                ${sfAnimThumb(sf.animExtSheetShiny, "闪光扩展动作图集")}
                 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
                   <strong style="font-size:13.5px;">${esc(sf.label)}</strong>
                   <span class="pill pill-blue" style="font-size:11px;">${esc(sf.category || "特殊形态")}</span>

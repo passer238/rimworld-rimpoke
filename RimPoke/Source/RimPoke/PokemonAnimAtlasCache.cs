@@ -20,7 +20,7 @@ namespace RimPoke
         Hop = 7
     }
 
-    // 运行时按需懒加载 POT 动作图集（512x1024 = 128px 帧，1024x2048 = 256px 高清帧），
+    // 运行时按需加载 1:2 的 4x8 成品。导入时按实际像素重排 9:16 源图。
     // 主图集 4 态 + 扩展图集 Shoot/Charge/Hurt/Hop，内置 LRU 上限防止显存溢出。
     public static class PokemonAnimAtlasCache
     {
@@ -169,7 +169,7 @@ namespace RimPoke
 
         static PokemonAnimAtlasCache()
         {
-            Log.Message("[RimPoke] AnimAtlas v6.10.0 active (main-thread GPU upload + MPB tint + thread-safe LRU + 128px/256px dual-spec)");
+            Log.Message("[RimPoke] AnimAtlas v7.1.0 active (main-thread GPU upload + MPB tint + thread-safe LRU + 128px/256px dual-spec)");
         }
 
         public static bool IsAnimMaterial(Material mat)
@@ -575,10 +575,11 @@ namespace RimPoke
                     || atlas.width < 256
                     || atlas.width > 2048)
                 {
-                    Log.Warning("[RimPoke] Anim atlas rejected: " + relPath + " " + atlas.width + "x" + atlas.height);
+                    Log.Warning("[RimPoke] Anim atlas rejected: " + relPath + " " + atlas.width + "x" + atlas.height + " (expected a packed 4x8 sheet with square frames)");
                     UnityEngine.Object.Destroy(atlas);
                     return LoadPixelsStatus.PermanentFail;
                 }
+
                 cellSize = atlas.width / 4;
                 if (cellSize != DefaultCellSize)
                 {
